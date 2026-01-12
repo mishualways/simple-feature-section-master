@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+  background-color: #121826;
+  background-image: url("../resources/Background_image@3x.png");
+  background-repeat: no-repeat;
+  background-position: top;
+  background-size: cover;
+  padding: 40px;
+}
+
+/*Mobile CSS*/
+/* author info */
+.author-info {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 16px;
+  color: rgb(55, 65, 81);
+  color: white;
+}
+
+.author-info a {
+  text-decoration: none;
+}
+
+/* main style start */
+/* card style */
+.main-card-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.main-card-container h1 {
+  text-align: center;
+  font-size: 35px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  color: white;
+}
+.main-card-container p {
+  text-align: center;
+  color: gray;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+.card-container{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.main-card-container .card {
+  padding: 20px;
+  background-color: #212936;
+  border-radius: 10px;
+}
+
+.main-card-container .card .icon {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  text-align: center;
+  color: gold;
+  font-size: 30px;
+  font-weight: 900;
+  background-color: #fdeed9;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+.main-card-container .card-container .card .icon2{
+    background-color: #dee9fb;
+    color: gray;
+}
+.main-card-container .card-container .card .icon3{
+    background-color: #fbe5e7;
+    color: white;
+}
+
+
+.main-card-container .card h2 {
+  color: white;
+  font-size: 17px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  text-align: left;
+}
+.main-card-container .card p {
+  font-size: 16px;
+  text-align: left;
+  line-height: 24px;
+  color: #dddddd;
+}
+
+.main-card-container .card img {
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+}
+
+/* main style end */
+
+/*Tablet */
+@media (min-width: 768px) {
+}
+
+/*Laptop */
+@media (min-width: 992px) {
+}
+
+/*Desktop */
+@media (min-width: 1200px) {
+}
